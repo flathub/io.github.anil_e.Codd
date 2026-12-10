@@ -28,7 +28,8 @@
         {
           "type": "git",
           "url": "https://github.com/anil-e/codd.git",
-          "commit": "e7e0d5edfe7be5d8ad14cf889c6a5eb2aa9b266f"
+          "tag": "v0.18.0",
+          "commit": "cda6bce3b84c2d6939b0a62d488bce04662d8d61"
         },
         "cargo-sources.json"
       ],
